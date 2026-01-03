@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+
+  <body>
+    <h1>Form Handling Using Frontend (html/css/js)</h1>
+    <div class="container">
+      <form>
+        <div>
+          <label for="name">Name</label>
+          <input
+            class="form-group"
+            id="name"
+            type="text"
+            placeholder="Enter your name"
+          />
+        </div>
+        <div>
+          <label for="name">Email</label>
+
+          <input
+            class="form-group"
+            id="email"
+            type="email"
+            placeholder="Enter your email"
+          />
+        </div>
+        <div>
+          <label for="name">Password</label>
+
+          <input
+            class="form-group"
+            id="pass"
+            type="password"
+            placeholder="Enter your new password"
+          />
+        </div>
+        <div>
+          <label for="name">Date of Birth</label>
+          <input
+            class="form-group"
+            id="date"
+            type="date"
+            placeholder="Date of birth"
+          />
+        </div>
+        <div>
+          <label for="name">Address</label>
+
+          <input
+            class="form-group"
+            id="address"
+            type="text"
+            placeholder="Enter your address"
+          />
+        </div>
+        <div>
+          <label for="name">Mobile</label>
+
+          <input
+            class="form-group"
+            id="mobile"
+            type="number"
+            placeholder="Enter your mobile number"
+          />
+        </div>
+
+        <button type="submit" onclick="submitingForm()">submit</button>
+      </form>
+    </div>
+    <table class="table">
+      <thead >
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Password</th>
+          <th>Date of Birth</th>
+          <th>Address</th>
+          <th>Mobile</th>
+          <th>Update</th>
+          <th >Delete</th>
+        </tr>
+        
+      </thead>
+      <tbody id ='tableBody'>
+      
+      </tbody>
+    </table>
+
+    <script src="form.js"></script>
+  </body>
+</html>

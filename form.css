@@ -1,0 +1,118 @@
+.container{
+    width: 420px;
+    height: auto;
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgb(243, 219, 234);
+    display: flex;
+    background: transparent;
+    margin: 30px;
+    box-shadow: 0px 0px 30px rgb(231, 29, 171);
+    border-radius: 30px;
+}
+.form-group{
+    height: 100%;
+    width: 350px;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    border-bottom: 1px solid rgb(248, 61, 217);
+    outline: none;
+    background: transparent;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 16px;
+
+
+}
+.form-group::placeholder{
+    font-size: 15px;
+    color: rgb(51, 45, 45);
+    
+}
+body{
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+    background-color: rgb(250, 196, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.gender{
+    width: 200px;
+    height: auto;
+    font-size: 18px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    
+}
+label{
+    font-size: 20px;
+
+}
+input[type="date"] {
+  font-size: 15px;
+  color: rgb(51, 45, 45);
+}
+button{
+    width: 100%;
+    border: none;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+    font-size: 18px;
+    background: linear-gradient(to left, rgb(255, 0, 191), rgb(162, 0, 255));
+
+
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 14px;
+  color: #0f172a; 
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0; 
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  background: #0ea5e9; 
+  color: #ffffff;
+  font-weight: 600;
+}
+
+
+.btn {
+  padding: 4px 8px;   
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #4caf50; 
+  color: white;
+}
+
+.delete-btn {
+  background-color: #f44336; 
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
